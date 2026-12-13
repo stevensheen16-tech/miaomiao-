@@ -37,6 +37,10 @@ html, body {
   touch-action: none; overscroll-behavior: none;
   background: linear-gradient(150deg, #FFF3EC 0%, #FBEFF6 45%, #EFEBFF 100%);
 }
+html { background-color: #EFEBFF; }
+@media (display-mode: standalone) {
+  html, body, #bg { bottom: auto; height: 100vh; }
+}
 button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; touch-action: manipulation; }
 
 /* ---------- background orbs ---------- */
